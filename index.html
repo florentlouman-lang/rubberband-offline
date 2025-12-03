@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Lecteur PRO RubberBand Offline HQ</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<h2>🎧 Lecteur PRO RubberBand (Offline HQ)</h2>
+<div id="waveform" style="height:150px;margin-bottom:20px;"></div>
+
+<div>
+  <label>Vitesse: <span id="speedVal">1.00</span></label>
+  <input id="speedSlider" type="range" min="0.25" max="4" step="0.01" value="1">
+</div>
+
+<div>
+  <label>Hauteur: <span id="pitchVal">0</span> demi-ton</label>
+  <input id="pitchSlider" type="range" min="-12" max="12" step="1" value="0">
+</div>
+
+<div id="playlist"></div>
+
+<script src="https://unpkg.com/wavesurfer.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/rubberband-wasm@1.0.0/dist/rubberband.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
